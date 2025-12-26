@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Red Dead Redemption</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+:root {
+    --primary-color: #0A192F;
+    --secondary-color: #122238;
+    --accent-color: #64FFDA;
+    --text-color: #CCD6F6;
+    --light-text: #8892B0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    padding: 15px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+/* Main content */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--secondary-color);
+    border-radius: 15px;
+    padding: 20px;
+    gap: 25px;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+.text-container {
+    text-align: center;
+}
+
+.game-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.game-subtitle {
+    font-size: 16px;
+    color: var(--light-text);
+    margin-bottom: 15px;
+}
+
+.text-container p {
+    font-size: 14px;
+    text-align: left;
+    color: var(--light-text);
+}
+
+/* CTA Button */
+.cta-button {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+    text-align: center;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+/* Stats */
+.stats-section {
+    margin-top: 25px;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    font-size: 14px;
+}
+
+/* Features */
+.features-section {
+    margin-top: 40px;
+}
+
+.features-section h2 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.feature-item {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.feature-icon {
+    font-size: 32px;
+    color: var(--accent-color);
+}
+
+/* Desktop improvements */
+@media (min-width: 992px) {
+    .container {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .main-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .text-container {
+        text-align: left;
+    }
+
+    .game-title {
+        font-size: 44px;
+    }
+
+    .cta-button {
+        margin: 20px 0;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <div class="logo">gamerXpress</div>
+</header>
+
+<section class="main-content">
+
+    <div class="image-container">
+        <img src="https://i.postimg.cc/W1jqM15P/red-dead-redemption-playstation-4-jeu-playstation-store-cover.jpg">
+    </div>
+
+    <div class="text-container">
+        <h1 class="game-title">Red Dead Redemption</h1>
+        <p class="game-subtitle">Download Red Dead Redemption</p>
+
+        <p>
+        Experience the legendary Wild West adventure. Step into the boots of John Marston, 
+        hunt down outlaws, survive shootouts, explore vast lands, and uncover a powerful story 
+        of redemption and sacrifice.
+        </p>
+
+        <a href="https://lockedapp.org/cl/i/82djj6" class="cta-button">
+            Install Now
+        </a>
+
+        <div class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-item"><i class="fab fa-android"></i> Android</div>
+                <div class="stat-item"><i class="fab fa-apple"></i> iOS</div>
+                <div class="stat-item"><i class="fas fa-star"></i> 8.5 / 10</div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<section class="features-section">
+    <h2>Why Play This Game?</h2>
+
+    <div class="features-grid">
+        <div class="feature-item">
+            <i class="fas fa-shield-alt feature-icon"></i>
+            <h3>Secure & Safe</h3>
+            <p>Risk-free experience</p>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-gift feature-icon"></i>
+            <h3>Exclusive Rewards</h3>
+            <p>Special bonuses</p>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-tachometer-alt feature-icon"></i>
+            <h3>Smooth Performance</h3>
+            <p>Optimized for mobile</p>
+        </div>
+    </div>
+</section>
+
+</div>
+</body>
+</html>
